@@ -12,7 +12,7 @@ saved queries, and writes a validation report.
 
 ## Data
 
-Shared folder: **[Paste the shared folder link here]**
+Shared folder: https://drive.google.com/drive/folders/1KzmAXJ7VSJMwVcmuW8gt862HtRLmUs1O?usp=sharing
 
 Download these three files from the shared folder into `data/source/` (the folder is git-ignored):
 

@@ -198,7 +198,10 @@ set_text(shp(s, "Text 1"), "Growth, Carbon, and Coastlines")
 set_text(shp(s, "Text 2"), "Dataset pair: 10, Development Economics (World Development Indicators + REST Countries), plus Our World in Data CO₂")
 set_text(shp(s, "Text 3"), "Team: Chigozirim Ike, Ugochi Onyejiaka")
 set_text(shp(s, "Text 4"), "Date: December 14, 2026")
-set_text(shp(s, "Text 7"), "[Paste the shared folder link here]")
+DATA_LINK = "https://drive.google.com/drive/folders/1KzmAXJ7VSJMwVcmuW8gt862HtRLmUs1O?usp=sharing"
+DATA_LINK_TEXT = DATA_LINK.split("?")[0]  # shown text; ?usp=sharing only matters to Google
+set_text(shp(s, "Text 7"), DATA_LINK_TEXT)
+shp(s, "Text 7").text_frame.paragraphs[0].runs[0].hyperlink.address = DATA_LINK
 
 # ------------------------------------------------------------------ 2. executive summary
 s = S[1]
@@ -265,13 +268,14 @@ fill(cap, [
 # ------------------------------------------------------------------ 5. data access
 s = S[4]
 fill(shp(s, "Text 5"), [
-    [("Link: ", True), ("[same link as the title slide]", False)],
+    [("Link: ", True), (DATA_LINK_TEXT, False)],
     [("WDI_CSV.zip ", True), ("(~282 MB): World Bank bulk download", False)],
     [("owid-co2-data.csv ", True), ("(~15 MB): Our World in Data", False)],
     [("restcountries_v5.json ", True), ("(~0.7 MB): the 254 countries we pulled from the API (3 requests)", False)],
     [("Where they go: ", True), ("all three in data/source/ inside the repo (e.g. data/source/WDI_CSV.zip). data/source/ is git-ignored.", False)],
     "If a file is missing, the sources container downloads WDI and OWID itself; REST Countries then needs an API key (below).",
 ], fit_to=shp(s, "Shape 3"))
+shp(s, "Text 5").text_frame.paragraphs[0].runs[1].hyperlink.address = DATA_LINK
 fill(shp(s, "Text 8"), [
     [("Before: ", True), ("Docker Desktop running with ~8 GB of memory, and the three files in data/source/. No API key is needed when restcountries_v5.json is there; otherwise copy .env.example to .env and set RESTCOUNTRIES_API_KEY (free key from restcountries.com).", False)],
     [("Run: ", True), ("docker compose up --build", False)],
