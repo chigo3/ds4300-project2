@@ -1,0 +1,151 @@
+{
+  "wdi_data_unpivot": {
+    "wide_rows": 398468,
+    "year_columns": 66
+  },
+  "wdi_values": {
+    "rows_in": 9053064,
+    "exact_duplicates_removed": 0,
+    "duplicate_key": [
+      "country_code",
+      "indicator_code",
+      "year"
+    ],
+    "rows_flagged_duplicate_key": 0,
+    "rows_with_null_key": 0,
+    "rows_out": 9053064
+  },
+  "tables": {
+    "silver.wdi_values": 9053064,
+    "silver.wdi_indicators": 1498,
+    "silver.wdi_countries": 265,
+    "silver.owid_co2": 56269,
+    "silver.countries": 254,
+    "silver.country_borders": 654,
+    "silver.country_languages": 424,
+    "silver.country_currencies": 271,
+    "silver.country_timezones": 341,
+    "silver.country_continents": 256,
+    "silver.country_capitals": 254,
+    "silver.country_gini": 735
+  },
+  "wdi_indicators": {
+    "rows_in": 1498,
+    "exact_duplicates_removed": 0,
+    "duplicate_key": [
+      "indicator_code"
+    ],
+    "rows_flagged_duplicate_key": 0,
+    "rows_with_null_key": 0,
+    "rows_out": 1498
+  },
+  "wdi_countries": {
+    "rows_in": 265,
+    "exact_duplicates_removed": 0,
+    "duplicate_key": [
+      "country_code"
+    ],
+    "rows_flagged_duplicate_key": 0,
+    "rows_with_null_key": 0,
+    "rows_out": 265
+  },
+  "owid_co2": {
+    "rows_in": 56269,
+    "exact_duplicates_removed": 0,
+    "duplicate_key": [
+      "country",
+      "year"
+    ],
+    "rows_flagged_duplicate_key": 0,
+    "rows_with_null_key": 0,
+    "rows_out": 56269
+  },
+  "countries": {
+    "rows_in": 254,
+    "exact_duplicates_removed": 0,
+    "duplicate_key": [
+      "iso3"
+    ],
+    "rows_flagged_duplicate_key": 0,
+    "rows_with_null_key": 4,
+    "rows_out": 254
+  },
+  "country_borders": {
+    "rows_in": 656,
+    "exact_duplicates_removed": 2,
+    "duplicate_key": [
+      "iso3",
+      "border_iso3"
+    ],
+    "rows_flagged_duplicate_key": 0,
+    "rows_with_null_key": 6,
+    "rows_out": 654
+  },
+  "country_languages": {
+    "rows_in": 425,
+    "exact_duplicates_removed": 1,
+    "duplicate_key": [
+      "iso3",
+      "iso639_3"
+    ],
+    "rows_flagged_duplicate_key": 0,
+    "rows_with_null_key": 7,
+    "rows_out": 424
+  },
+  "country_currencies": {
+    "rows_in": 272,
+    "exact_duplicates_removed": 1,
+    "duplicate_key": [
+      "iso3",
+      "currency_code"
+    ],
+    "rows_flagged_duplicate_key": 0,
+    "rows_with_null_key": 3,
+    "rows_out": 271
+  },
+  "country_timezones": {
+    "rows_in": 344,
+    "exact_duplicates_removed": 3,
+    "duplicate_key": [
+      "iso3",
+      "utc_offset"
+    ],
+    "rows_flagged_duplicate_key": 0,
+    "rows_with_null_key": 1,
+    "rows_out": 341
+  },
+  "country_continents": {
+    "rows_in": 257,
+    "exact_duplicates_removed": 1,
+    "duplicate_key": [
+      "iso3",
+      "continent"
+    ],
+    "rows_flagged_duplicate_key": 0,
+    "rows_with_null_key": 3,
+    "rows_out": 256
+  },
+  "country_capitals": {
+    "rows_in": 254,
+    "exact_duplicates_removed": 0,
+    "duplicate_key": [
+      "iso3",
+      "capital_name"
+    ],
+    "rows_flagged_duplicate_key": 0,
+    "rows_with_null_key": 4,
+    "rows_out": 254
+  },
+  "country_gini": {
+    "rows_in": 735,
+    "exact_duplicates_removed": 0,
+    "duplicate_key": [
+      "iso3",
+      "year"
+    ],
+    "rows_flagged_duplicate_key": 0,
+    "rows_with_null_key": 0,
+    "rows_out": 735
+  },
+  "load_date": "2026-12-14"
+}

@@ -1,0 +1,5 @@
+region,landlocked_countries,poorer_than_neighbors,avg_gdp_pc_gap_pct,avg_electricity_gap_pts,avg_renewable_gap_pts,avg_co2_pc_gap_t
+Africa,16,12,-40.3,-18.4,13.3,-1.4
+Europe,12,5,25.8,0.0,0.7,0.46
+Asia,11,9,-49.9,-0.4,12.2,-2.23
+Americas,2,2,-56.1,-1.1,8.6,-1.56

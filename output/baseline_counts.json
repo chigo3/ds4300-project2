@@ -1,0 +1,25 @@
+{
+  "recorded_at": "2026-12-14T01:37:35+00:00",
+  "counts": {
+    "wdi_data": {
+      "system": "RDS Postgres devecon-db/devecon",
+      "object": "wdi_data",
+      "rows": 398468
+    },
+    "wdi_country": {
+      "system": "RDS Postgres devecon-db/devecon",
+      "object": "wdi_country",
+      "rows": 265
+    },
+    "owid_co2": {
+      "system": "RDS Postgres devecon-db/devecon",
+      "object": "owid_co2",
+      "rows": 56269
+    },
+    "restcountries": {
+      "system": "DocumentDB countries-docdb",
+      "object": "restcountries.countries",
+      "documents": 254
+    }
+  }
+}

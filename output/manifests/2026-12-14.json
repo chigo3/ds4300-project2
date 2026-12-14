@@ -1,0 +1,62 @@
+[
+  {
+    "dataset": "wdi_data",
+    "source_system": "Amazon RDS for PostgreSQL (devecon-db), database devecon, table wdi_data",
+    "extract_started_utc": "2026-12-14T01:37:37+00:00",
+    "extract_finished_utc": "2026-12-14T01:37:47+00:00",
+    "s3_prefix": "s3://ds4300-lake/raw/wdi_data/2026-12-14/",
+    "format": "parquet",
+    "files": [
+      "part-00000-a91d51a8-fe5d-4637-95c0-cfaf07e1c678-c000.snappy.parquet"
+    ],
+    "source_row_count": 398468,
+    "landed_row_count": 398468,
+    "counts_match": true,
+    "objects_replaced_from_earlier_run": 3
+  },
+  {
+    "dataset": "wdi_country",
+    "source_system": "Amazon RDS for PostgreSQL (devecon-db), database devecon, table wdi_country",
+    "extract_started_utc": "2026-12-14T01:37:47+00:00",
+    "extract_finished_utc": "2026-12-14T01:37:47+00:00",
+    "s3_prefix": "s3://ds4300-lake/raw/wdi_country/2026-12-14/",
+    "format": "parquet",
+    "files": [
+      "part-00000-8b7edb7a-8151-45e0-91ff-075194de064a-c000.snappy.parquet"
+    ],
+    "source_row_count": 265,
+    "landed_row_count": 265,
+    "counts_match": true,
+    "objects_replaced_from_earlier_run": 3
+  },
+  {
+    "dataset": "owid_co2",
+    "source_system": "Amazon RDS for PostgreSQL (devecon-db), database devecon, table owid_co2",
+    "extract_started_utc": "2026-12-14T01:37:47+00:00",
+    "extract_finished_utc": "2026-12-14T01:37:48+00:00",
+    "s3_prefix": "s3://ds4300-lake/raw/owid_co2/2026-12-14/",
+    "format": "parquet",
+    "files": [
+      "part-00000-e7687b59-6b8e-48a6-b4cb-fb95bfc5fb47-c000.snappy.parquet"
+    ],
+    "source_row_count": 56269,
+    "landed_row_count": 56269,
+    "counts_match": true,
+    "objects_replaced_from_earlier_run": 3
+  },
+  {
+    "dataset": "restcountries",
+    "source_system": "Amazon DocumentDB (countries-docdb), database restcountries, collection countries",
+    "extract_started_utc": "2026-12-14T01:37:48+00:00",
+    "extract_finished_utc": "2026-12-14T01:37:48+00:00",
+    "s3_prefix": "s3://ds4300-lake/raw/restcountries/2026-12-14/",
+    "format": "jsonl",
+    "files": [
+      "countries.jsonl"
+    ],
+    "source_row_count": 254,
+    "landed_row_count": 254,
+    "counts_match": true,
+    "objects_replaced_from_earlier_run": 2
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "database": "gold",
+    "table": "country_decoupling",
+    "type": "ICEBERG",
+    "location": "s3://warehouse/gold/country_decoupling"
+  },
+  {
+    "database": "gold",
+    "table": "country_profile",
+    "type": "ICEBERG",
+    "location": "s3://warehouse/gold/country_profile"
+  },
+  {
+    "database": "gold",
+    "table": "country_year_metrics",
+    "type": "ICEBERG",
+    "location": "s3://warehouse/gold/country_year_metrics"
+  },
+  {
+    "database": "gold",
+    "table": "landlocked_neighbor_pairs",
+    "type": "ICEBERG",
+    "location": "s3://warehouse/gold/landlocked_neighbor_pairs"
+  }
+]

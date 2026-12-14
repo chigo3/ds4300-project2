@@ -1,0 +1,439 @@
+{
+  "restcountries_vs_wdi": {
+    "restcountries_only": [
+      {
+        "code": null,
+        "name": "South Ossetia"
+      },
+      {
+        "code": null,
+        "name": "Abkhazia"
+      },
+      {
+        "code": null,
+        "name": "Northern Cyprus"
+      },
+      {
+        "code": null,
+        "name": "Somaliland"
+      },
+      {
+        "code": "AIA",
+        "name": "Anguilla"
+      },
+      {
+        "code": "ALA",
+        "name": "Åland Islands"
+      },
+      {
+        "code": "ATA",
+        "name": "Antarctica"
+      },
+      {
+        "code": "ATF",
+        "name": "French Southern and Antarctic Lands"
+      },
+      {
+        "code": "BES",
+        "name": "Caribbean Netherlands"
+      },
+      {
+        "code": "BLM",
+        "name": "Saint Barthélemy"
+      },
+      {
+        "code": "BVT",
+        "name": "Bouvet Island"
+      },
+      {
+        "code": "CCK",
+        "name": "Cocos (Keeling) Islands"
+      },
+      {
+        "code": "COK",
+        "name": "Cook Islands"
+      },
+      {
+        "code": "CXR",
+        "name": "Christmas Island"
+      },
+      {
+        "code": "ESH",
+        "name": "Western Sahara"
+      },
+      {
+        "code": "FLK",
+        "name": "Falkland Islands"
+      },
+      {
+        "code": "GGY",
+        "name": "Guernsey"
+      },
+      {
+        "code": "GLP",
+        "name": "Guadeloupe"
+      },
+      {
+        "code": "GUF",
+        "name": "French Guiana"
+      },
+      {
+        "code": "HMD",
+        "name": "Heard Island and McDonald Islands"
+      },
+      {
+        "code": "IOT",
+        "name": "British Indian Ocean Territory"
+      },
+      {
+        "code": "JEY",
+        "name": "Jersey"
+      },
+      {
+        "code": "MSR",
+        "name": "Montserrat"
+      },
+      {
+        "code": "MTQ",
+        "name": "Martinique"
+      },
+      {
+        "code": "MYT",
+        "name": "Mayotte"
+      },
+      {
+        "code": "NFK",
+        "name": "Norfolk Island"
+      },
+      {
+        "code": "NIU",
+        "name": "Niue"
+      },
+      {
+        "code": "PCN",
+        "name": "Pitcairn Islands"
+      },
+      {
+        "code": "REU",
+        "name": "Réunion"
+      },
+      {
+        "code": "SGS",
+        "name": "South Georgia"
+      },
+      {
+        "code": "SHN",
+        "name": "Saint Helena, Ascension and Tristan da Cunha"
+      },
+      {
+        "code": "SJM",
+        "name": "Svalbard and Jan Mayen"
+      },
+      {
+        "code": "SPM",
+        "name": "Saint Pierre and Miquelon"
+      },
+      {
+        "code": "TKL",
+        "name": "Tokelau"
+      },
+      {
+        "code": "TWN",
+        "name": "Taiwan"
+      },
+      {
+        "code": "UMI",
+        "name": "United States Minor Outlying Islands"
+      },
+      {
+        "code": "UNK",
+        "name": "Kosovo"
+      },
+      {
+        "code": "VAT",
+        "name": "Vatican City"
+      },
+      {
+        "code": "WLF",
+        "name": "Wallis and Futuna"
+      }
+    ],
+    "wdi_only": [
+      {
+        "code": "CHI",
+        "name": "Channel Islands"
+      },
+      {
+        "code": "XKX",
+        "name": "Kosovo"
+      }
+    ],
+    "restcountries_only_count": 39,
+    "wdi_only_count": 2
+  },
+  "restcountries_vs_owid": {
+    "restcountries_only": [
+      {
+        "code": null,
+        "name": "South Ossetia"
+      },
+      {
+        "code": null,
+        "name": "Abkhazia"
+      },
+      {
+        "code": null,
+        "name": "Northern Cyprus"
+      },
+      {
+        "code": null,
+        "name": "Somaliland"
+      },
+      {
+        "code": "ALA",
+        "name": "Åland Islands"
+      },
+      {
+        "code": "ASM",
+        "name": "American Samoa"
+      },
+      {
+        "code": "ATF",
+        "name": "French Southern and Antarctic Lands"
+      },
+      {
+        "code": "BLM",
+        "name": "Saint Barthélemy"
+      },
+      {
+        "code": "BVT",
+        "name": "Bouvet Island"
+      },
+      {
+        "code": "CCK",
+        "name": "Cocos (Keeling) Islands"
+      },
+      {
+        "code": "CYM",
+        "name": "Cayman Islands"
+      },
+      {
+        "code": "ESH",
+        "name": "Western Sahara"
+      },
+      {
+        "code": "FLK",
+        "name": "Falkland Islands"
+      },
+      {
+        "code": "GGY",
+        "name": "Guernsey"
+      },
+      {
+        "code": "GIB",
+        "name": "Gibraltar"
+      },
+      {
+        "code": "GUM",
+        "name": "Guam"
+      },
+      {
+        "code": "HMD",
+        "name": "Heard Island and McDonald Islands"
+      },
+      {
+        "code": "IMN",
+        "name": "Isle of Man"
+      },
+      {
+        "code": "IOT",
+        "name": "British Indian Ocean Territory"
+      },
+      {
+        "code": "JEY",
+        "name": "Jersey"
+      },
+      {
+        "code": "MAF",
+        "name": "Saint Martin"
+      },
+      {
+        "code": "MNP",
+        "name": "Northern Mariana Islands"
+      },
+      {
+        "code": "NFK",
+        "name": "Norfolk Island"
+      },
+      {
+        "code": "PCN",
+        "name": "Pitcairn Islands"
+      },
+      {
+        "code": "PRI",
+        "name": "Puerto Rico"
+      },
+      {
+        "code": "SGS",
+        "name": "South Georgia"
+      },
+      {
+        "code": "SJM",
+        "name": "Svalbard and Jan Mayen"
+      },
+      {
+        "code": "TKL",
+        "name": "Tokelau"
+      },
+      {
+        "code": "UMI",
+        "name": "United States Minor Outlying Islands"
+      },
+      {
+        "code": "UNK",
+        "name": "Kosovo"
+      },
+      {
+        "code": "VIR",
+        "name": "United States Virgin Islands"
+      }
+    ],
+    "owid_only": [],
+    "restcountries_only_count": 31,
+    "owid_only_count": 0
+  },
+  "wdi_vs_owid": {
+    "wdi_only": [
+      {
+        "code": "ASM",
+        "name": "American Samoa"
+      },
+      {
+        "code": "CHI",
+        "name": "Channel Islands"
+      },
+      {
+        "code": "CYM",
+        "name": "Cayman Islands"
+      },
+      {
+        "code": "GIB",
+        "name": "Gibraltar"
+      },
+      {
+        "code": "GUM",
+        "name": "Guam"
+      },
+      {
+        "code": "IMN",
+        "name": "Isle of Man"
+      },
+      {
+        "code": "MAF",
+        "name": "St. Martin (French part)"
+      },
+      {
+        "code": "MNP",
+        "name": "Northern Mariana Islands"
+      },
+      {
+        "code": "PRI",
+        "name": "Puerto Rico (US)"
+      },
+      {
+        "code": "VIR",
+        "name": "Virgin Islands (US)"
+      },
+      {
+        "code": "XKX",
+        "name": "Kosovo"
+      }
+    ],
+    "owid_only": [
+      {
+        "code": "AIA",
+        "name": "Anguilla"
+      },
+      {
+        "code": "ATA",
+        "name": "Antarctica"
+      },
+      {
+        "code": "BES",
+        "name": "Bonaire Sint Eustatius and Saba"
+      },
+      {
+        "code": "COK",
+        "name": "Cook Islands"
+      },
+      {
+        "code": "CXR",
+        "name": "Christmas Island"
+      },
+      {
+        "code": "GLP",
+        "name": "Guadeloupe"
+      },
+      {
+        "code": "GUF",
+        "name": "French Guiana"
+      },
+      {
+        "code": "MSR",
+        "name": "Montserrat"
+      },
+      {
+        "code": "MTQ",
+        "name": "Martinique"
+      },
+      {
+        "code": "MYT",
+        "name": "Mayotte"
+      },
+      {
+        "code": "NIU",
+        "name": "Niue"
+      },
+      {
+        "code": "REU",
+        "name": "Reunion"
+      },
+      {
+        "code": "SHN",
+        "name": "Saint Helena"
+      },
+      {
+        "code": "SPM",
+        "name": "Saint Pierre and Miquelon"
+      },
+      {
+        "code": "TWN",
+        "name": "Taiwan"
+      },
+      {
+        "code": "VAT",
+        "name": "Vatican"
+      },
+      {
+        "code": "WLF",
+        "name": "Wallis and Futuna"
+      }
+    ],
+    "wdi_only_count": 11,
+    "owid_only_count": 17
+  },
+  "excluded_aggregates": {
+    "wdi_aggregate_economies": 48,
+    "wdi_value_rows_for_aggregates": 1542927,
+    "wdi_value_rows_for_codes_missing_from_wdi_country": 0,
+    "owid_rows_without_iso_code": 7963
+  },
+  "unmatched_codes_with_same_name": [
+    {
+      "code_a": "UNK",
+      "code_b": "XKX",
+      "name": "Kosovo"
+    }
+  ],
+  "countries_in_all_three": 206
+}

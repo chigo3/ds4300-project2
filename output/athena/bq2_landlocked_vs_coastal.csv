@@ -1,0 +1,3 @@
+geography,countries,gdp_per_capita_usd,electricity_access_pct,renewable_energy_pct,co2_per_capita_t,co2_per_gdp_kg
+coastal,163,17229.0,88.8,26.7,4.94,0.247
+landlocked,43,11653.0,75.7,42.7,3.25,0.237

@@ -1,0 +1,7 @@
+income_group,oecd,countries,absolute_decoupling,pct_absolute,avg_gdp_pc_change_pct,avg_co2_pc_change_pct
+High income,OECD,35,31,88.6,54.0,-28.3
+High income,non-OECD,33,16,48.5,67.4,-3.0
+Upper middle income,OECD,3,1,33.3,73.9,24.8
+Upper middle income,non-OECD,55,10,18.2,100.7,61.7
+Lower middle income,non-OECD,46,5,10.9,72.5,124.4
+Low income,non-OECD,23,0,0.0,45.7,110.8

@@ -1,0 +1,7 @@
+# Datasets are large: they live in the shared folder (see README), not in git.
+data/source/*
+!data/source/.gitkeep
+.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
