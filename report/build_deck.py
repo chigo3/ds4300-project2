@@ -197,7 +197,7 @@ s = S[0]
 set_text(shp(s, "Text 1"), "Growth, Carbon, and Coastlines")
 set_text(shp(s, "Text 2"), "Dataset pair: 10, Development Economics (World Development Indicators + REST Countries), plus Our World in Data CO₂")
 set_text(shp(s, "Text 3"), "Team: Chigozirim Ike, Ugochi Onyejiaka")
-set_text(shp(s, "Text 4"), "Date: December 14, 2026")
+set_text(shp(s, "Text 4"), "Date: December 13, 2026")
 DATA_LINK = "https://drive.google.com/drive/folders/1KzmAXJ7VSJMwVcmuW8gt862HtRLmUs1O?usp=sharing"
 DATA_LINK_TEXT = DATA_LINK.split("?")[0]  # shown text; ?usp=sharing only matters to Google
 set_text(shp(s, "Text 7"), DATA_LINK_TEXT)
