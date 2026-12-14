@@ -1,11 +1,31 @@
-# DS 4300 Project 2: Growth, Carbon, and Coastlines
+# Growth, Carbon, and Coastlines
 
-Chigozirim Ike, Ugochi Onyejiaka
+DS 4300 Project 2 · Chigozirim Ike and Ugochi Onyejiaka
 
-Dataset pair 10 (World Development Indicators + REST Countries) plus Our World in Data CO₂ as the third dataset.
-One `docker compose up` loads the sources, extracts them to S3, cleans them into Iceberg tables with Spark,
-joins them into curated tables, registers everything in Glue, answers the two business questions with Athena
-saved queries, and writes a validation report.
+Between 2000 and 2024, Uzbekistan more than tripled its GDP per person and cut its CO₂ per person by a third.
+Nepal sits between China and India with no coastline, and from 2018 to 2022 it produced about $1,060 of GDP
+per person while its two neighbours averaged $6,370. We built this pipeline to find out which of those
+stories is the rule.
+
+**Can a country get richer while it emits less?** 63 of the 195 countries with enough data did it, and most
+of them are rich: 31 of 35 high-income OECD members made the cut, and none of the 23 low-income countries
+did. In Europe 76% of countries pulled it off; in Africa, 12%.
+
+**Does a missing coastline hold a country back?** In Asia and Africa, yes. 28 of the 40 landlocked countries
+with GDP data earn less per person than their coastal neighbours, about half as much in Asia and 40% less in
+Africa. Europe flips the pattern. Switzerland and Luxembourg earn more than twice what their neighbours do.
+
+Answering both questions takes three datasets that disagree about what a country is. The World Bank's World
+Development Indicators carry the economics in one wide table, a column per year, which we unpivot from 398,468
+rows into 9 million values. REST Countries supplies geography as nested JSON: borders, the landlocked flag, OECD
+membership. Our World in Data adds the CO₂ figures. The three agree on 206 countries. Kosovo goes by two
+different codes, and the World Bank publishes nothing for Taiwan.
+
+One `docker compose up` runs the whole pipeline on emulated AWS. It loads the sources into RDS and DocumentDB,
+extracts them to S3, cleans them into Iceberg tables with Spark, joins them, registers everything in Glue,
+answers both questions with Athena saved queries, and writes a validation report.
+
+The business questions as the report states them (dataset pair 10 plus OWID CO₂ as the third dataset):
 
 - **BQ1:** Since 2000, which countries grew GDP per capita while cutting CO₂ per capita, and how does that differ by region, income group, and OECD membership?
 - **BQ2:** Do landlocked countries trail their coastal neighbours on GDP per capita, electricity access, and renewables, and do they emit less CO₂?
